@@ -1,0 +1,6 @@
+body{margin:0;font-family:sans-serif;background:linear-gradient(135deg,#1a002a,#4b0082);color:white;text-align:center;}
+#landing{height:100vh;display:flex;flex-direction:column;justify-content:center;}
+button{padding:15px;border:none;border-radius:10px;background:#8000ff;color:white;font-size:18px;}
+.gallery img{width:250px;border-radius:12px;margin:10px;transition:0.3s;}
+.gallery img:hover{transform:scale(1.1);}
+#site{display:none;}

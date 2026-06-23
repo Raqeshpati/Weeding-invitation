@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxury Wedding</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="landing">
+<h1>💍 Avijit ❤️ Kirtikausik</h1>
+<button onclick="openInvite()">Open Invitation</button>
+</div>
+
+<div id="site">
+<header>
+<h1>Avijit ❤️ Kirtikausik</h1>
+</header>
+
+<div class="countdown" id="count"></div>
+
+<div class="gallery">
+<img src="images/photo1.png">
+<img src="images/photo2.png">
+<img src="images/photo3.png">
+<img src="images/photo4.png">
+<img src="images/photo5.png">
+</div>
+
+<p>Wedding: 26 June 2026</p>
+<p>Reception: 28 June 2026</p>
+<p>🙏 With blessings of MANMOHAN PATI, URMILA PATI & Family</p>
+<p>📞 RSVP: 9861210417 | 7008565195</p>
+
+<button onclick="toggleMusic()">🎵 Music</button>
+<audio id="music" loop>
+<source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_c5f5bb.mp3">
+</audio>
+
+<script>
+function openInvite(){document.getElementById('landing').style.display='none';document.getElementById('site').style.display='block';document.getElementById('music').play();}
+
+function toggleMusic(){var m=document.getElementById('music'); if(m.paused){m.play()} else{m.pause();}}
+
+var dday = new Date("June 26, 2026").getTime();
+setInterval(()=>{
+ let now = new Date().getTime();
+ let dist = dday-now;
+ let days = Math.floor(dist/(1000*60*60*24));
+ document.getElementById('count').innerHTML = "⏳ "+days+" Days Left";
+},1000);
+</script>
+
+</body>
+</html>
